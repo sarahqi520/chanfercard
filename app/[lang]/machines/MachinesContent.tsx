@@ -259,7 +259,7 @@ export default function MachinesContent({ dict, locale }: Props) {
                     <ArrowRight size={14} />
                   </span>
                   <Link
-                    href={`/${locale}/contact`}
+                    href={`/${locale}/contact?ref=machine:${machine.id}`}
                     onClick={(e) => e.stopPropagation()}
                     className="inline-flex items-center gap-1 text-xs font-medium text-muted-foreground hover:text-primary transition-colors"
                   >

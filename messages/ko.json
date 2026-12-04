@@ -2152,5 +2152,12 @@
       "description": "모든 기계 뒤에 있는 사람들 — CHANFER의 팀 문화.",
       "button": "팀 사진 보기"
     }
+  },
+  "inquiry": {
+    "bannerTitle": "문의 중인 제품",
+    "machinePrefix": "기계",
+    "solutionPrefix": "솔루션",
+    "prefill": "다음에 대해 문의하고 싶습니다",
+    "solutionInquire": "{name} 문의하기"
   }
 }

@@ -2152,5 +2152,12 @@
       "description": "すべての機械の裏側にいる人々 — CHANFER のチーム文化。",
       "button": "チームの写真を見る"
     }
+  },
+  "inquiry": {
+    "bannerTitle": "お問い合わせ中",
+    "machinePrefix": "装置",
+    "solutionPrefix": "ソリューション",
+    "prefill": "以下について問い合わせたいです",
+    "solutionInquire": "{name} について問い合わせる"
   }
 }

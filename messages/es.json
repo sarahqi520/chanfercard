@@ -2152,5 +2152,12 @@
       "description": "Las personas detrás de cada máquina — la cultura de equipo de CHANFER.",
       "button": "Ver fotos del equipo"
     }
+  },
+  "inquiry": {
+    "bannerTitle": "Estás consultando sobre",
+    "machinePrefix": "Máquina",
+    "solutionPrefix": "Solución",
+    "prefill": "Me gustaría consultar sobre",
+    "solutionInquire": "Consultar sobre {name}"
   }
 }

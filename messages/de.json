@@ -2164,5 +2164,12 @@
       "description": "Die Menschen hinter jeder Maschine — die Teamkultur bei CHANFER.",
       "button": "Teamfotos ansehen"
     }
+  },
+  "inquiry": {
+    "bannerTitle": "Sie fragen an zu",
+    "machinePrefix": "Maschine",
+    "solutionPrefix": "Lösung",
+    "prefill": "Ich möchte anfragen zu",
+    "solutionInquire": "Anfrage zu {name}"
   }
 }

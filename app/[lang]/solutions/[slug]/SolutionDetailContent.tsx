@@ -147,6 +147,13 @@ export default function SolutionDetailContent({ dict, locale, solutionId }: Prop
                 {name}
               </h1>
               <p className="mt-2 text-lg text-muted-foreground">{subtitle}</p>
+              <Link
+                href={`/${locale}/contact?ref=solution:${solutionId}`}
+                className="mt-4 inline-flex items-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-lg hover:bg-primary-dark transition-colors text-sm"
+              >
+                {((dict.inquiry as Record<string, string>)?.solutionInquire ?? "Inquire About {name}").replace("{name}", name)}
+                <ArrowRight size={16} />
+              </Link>
             </div>
           </div>
         </div>
@@ -487,7 +494,7 @@ export default function SolutionDetailContent({ dict, locale, solutionId }: Prop
           </p>
           <div className="mt-8 flex flex-wrap gap-4 justify-center">
             <Link
-              href={`/${locale}/contact`}
+              href={`/${locale}/contact?ref=solution:${solutionId}`}
               className="px-8 py-3.5 bg-white text-primary font-bold rounded-lg hover:bg-accent hover:text-white transition-colors"
             >
               {(dict.contact as Record<string, string>).title1

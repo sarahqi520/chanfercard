@@ -168,7 +168,7 @@ export default function MachineDetailContent({ dict, locale, machineId }: Props)
 
               {/* CTA */}
               <Link
-                href={`/${locale}/contact`}
+                href={`/${locale}/contact?ref=machine:${machineId}`}
                 className="mt-6 inline-flex items-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-lg hover:bg-primary-dark transition-colors text-sm"
               >
                 {(machinesDict.inquire as string)
@@ -445,7 +445,7 @@ export default function MachineDetailContent({ dict, locale, machineId }: Props)
           </p>
           <div className="mt-8 flex flex-wrap gap-4 justify-center">
             <Link
-              href={`/${locale}/contact`}
+              href={`/${locale}/contact?ref=machine:${machineId}`}
               className="px-8 py-3.5 bg-white text-primary font-bold rounded-lg hover:bg-accent hover:text-white transition-colors"
             >
               {(dict.contact as Record<string, string>).title1

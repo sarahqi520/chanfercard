@@ -2222,5 +2222,12 @@
       "description": "每台设备背后的人——走进长发的团队文化。",
       "button": "查看团队照片"
     }
+  },
+  "inquiry": {
+    "bannerTitle": "您正在咨询",
+    "machinePrefix": "设备",
+    "solutionPrefix": "方案",
+    "prefill": "我想咨询",
+    "solutionInquire": "咨询「{name}」"
   }
 }

@@ -2152,5 +2152,12 @@
       "description": "Люди за каждым станком — культура команды CHANFER.",
       "button": "Смотреть фото команды"
     }
+  },
+  "inquiry": {
+    "bannerTitle": "Вы запрашиваете",
+    "machinePrefix": "Оборудование",
+    "solutionPrefix": "Решение",
+    "prefill": "Я хотел бы узнать о",
+    "solutionInquire": "Запросить о {name}"
   }
 }

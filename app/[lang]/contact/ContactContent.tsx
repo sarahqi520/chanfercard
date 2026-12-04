@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Image from "next/image";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -25,6 +25,31 @@ type Props = {
 };
 
 export default function ContactContent({ dict, locale }: Props) {
+  // Inquiry source: ?ref=machine:<id> or ?ref=solution:<id>
+  const [inquirySource, setInquirySource] = useState("");
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const ref = new URLSearchParams(window.location.search).get("ref") || "";
+    if (!ref) return;
+    const [kind, id] = ref.split(":");
+    if (!id) return;
+    let name = "";
+    if (kind === "machine") {
+      const md = ((dict.machines as Record<string, unknown>)?.machinesData as Record<string, Record<string, unknown>>) ?? {};
+      name = (md[id]?.name as string) ?? "";
+    } else if (kind === "solution") {
+      const sd = ((dict.solutions as Record<string, unknown>)?.solutionsData as Record<string, Record<string, unknown>>) ?? {};
+      name = (sd[id]?.name as string) ?? "";
+    }
+    if (!name) return;
+    const label = (dict.inquiry as Record<string, string>) ?? {};
+    const prefix = kind === "machine" ? (label.machinePrefix ?? "Machine") : (label.solutionPrefix ?? "Solution");
+    setInquirySource(`${prefix}: ${name}`);
+    setFormData((prev) => ({
+      ...prev,
+      message: `${label.prefill ?? "I would like to inquire about"}: ${name}.\n\n`,
+    }));
+  }, [dict]);
   const [formSubmitted, setFormSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState("");
@@ -48,13 +73,14 @@ export default function ContactContent({ dict, locale }: Props) {
       // NOTE: on first-ever use, FormSubmit sends a one-time confirmation email to the
       // recipient address. Click the confirm link in that email to activate the form.
       const payload = {
-        _subject: `New inquiry - ${formData.company || formData.name} - CHANFER website`,
+        _subject: `New inquiry${inquirySource ? " - " + inquirySource : ""} - ${formData.company || formData.name} - CHANFER website`,
         _replyto: formData.email,
         _template: "table",
         Name: formData.name,
         Company: formData.company,
         Email: formData.email,
         Phone: formData.phone || "-",
+        "Inquiry Source": inquirySource || "-",
         "Product type": formData.product || "-",
         Quantity: formData.quantity || "-",
         "Project details": formData.message || "-",
@@ -262,6 +288,18 @@ export default function ContactContent({ dict, locale }: Props) {
                     </div>
                   ) : (
                     <form onSubmit={handleSubmit} className="space-y-4">
+                  {inquirySource && (
+                    <div className="mb-5 flex items-start gap-3 rounded-lg border border-accent/40 bg-accent/10 p-4">
+                      <MessageCircle size={18} className="text-accent-dark mt-0.5 shrink-0" />
+                      <div>
+                        <p className="text-xs font-semibold uppercase tracking-wider text-accent-dark mb-1">
+                          {(dict.inquiry as Record<string, string>)?.bannerTitle ?? "You are inquiring about"}
+                        </p>
+                        <p className="text-sm font-bold">{inquirySource}</p>
+                      </div>
+                    </div>
+                  )}
+                  
                       <div className="grid md:grid-cols-2 gap-4">
                         <div>
                           <label className="block text-sm font-medium mb-1.5">

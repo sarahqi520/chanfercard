@@ -2194,5 +2194,12 @@
       "description": "The people behind every machine — explore team culture at CHANFER.",
       "button": "View team photos"
     }
+  },
+  "inquiry": {
+    "bannerTitle": "You are inquiring about",
+    "machinePrefix": "Machine",
+    "solutionPrefix": "Solution",
+    "prefill": "I would like to inquire about",
+    "solutionInquire": "Inquire About {name}"
   }
 }
