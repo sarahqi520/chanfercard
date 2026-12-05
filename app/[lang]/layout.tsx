@@ -62,11 +62,11 @@ function buildLocalBusinessSchema() {
     name: "Guangzhou Chanfer Intelligent Equipment Co., Ltd",
     alternateName: "CHANFER",
     description:
-      "Manufacturer of automated card packaging machinery and complete packaging lines for trading cards, game cards and board games. Established 2011.",
+      "Manufacturer of automated card packaging machinery and complete packaging lines for trading cards, game cards and card packaging lines for trading cards, game cards and board games. A CHANFER Group company.",
     url: BASE_URL,
     telephone: "+86-130-6098-5132",
     email: "sarah@gzchanfer.com",
-    foundingDate: "2011",
+    foundingDate: "2025-04-30",
     priceRange: "$$",
     image: `${BASE_URL}/images/og/og-image-en.jpg`,
     address: {
@@ -245,14 +245,13 @@ export default async function LangLayout({ children, params }: Props) {
         email: "sarah@gzchanfer.com",
         availableLanguage: ["English", "Chinese (Simplified)", "Russian", "Italian", "German", "French", "Spanish", "Korean", "Japanese"],
       },
-      {
-        "@type": "ContactPoint",
-        telephone: "+86-20-8482-1674",
-        contactType: "customer service",
-        email: "sarah@gzchanfer.com",
-      },
     ],
-    foundingDate: "2011",
+    foundingDate: "2025-04-30",
+    parentOrganization: {
+      "@type": "Organization",
+      "name": "Dongguan Chanfer Intelligent Packing Technology Co., Ltd",
+      "foundingDate": "2011-01-21",
+    },
     numberOfEmployees: {
       "@type": "QuantitativeValue",
       value: 100,

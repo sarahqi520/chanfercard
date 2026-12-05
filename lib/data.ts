@@ -1023,7 +1023,7 @@ export const companyInfo = {
   brandName: "CUKKE",
   founded: 2011,
   experience: "15+",
-  clients: "8000+",
+  clients: "1000+",
   patents: "100+",
   employees: "100+",
   factoryArea: "12000m²",
