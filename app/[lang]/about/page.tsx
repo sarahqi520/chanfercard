@@ -216,6 +216,23 @@ export default async function AboutPage({ params }: Props) {
                 <div className="space-y-4 text-muted-foreground leading-relaxed">
                   <p dangerouslySetInnerHTML={{ __html: overview.intro1 }} />
                   <p>{overview.intro2}</p>
+                  {/* Group structure */}
+                  <div className="mt-4 p-5 rounded-xl border border-border bg-muted/40">
+                    <div className="text-sm font-semibold mb-3">One group, two entities · 一个集团，两个实体</div>
+                    <div className="grid sm:grid-cols-2 gap-4">
+                      <div className="p-4 rounded-lg bg-card border border-border">
+                        <div className="text-xs text-primary font-medium mb-1">PARENT COMPANY · MANUFACTURING</div>
+                        <div className="text-sm font-semibold leading-snug mb-1">Dongguan Chanfer Intelligent Packing Technology Co., Ltd</div>
+                        <p className="text-xs text-muted-foreground leading-relaxed">Founded 2011 · R&amp;D and manufacturing base · 100+ patents</p>
+                      </div>
+                      <div className="p-4 rounded-lg bg-card border border-border">
+                        <div className="text-xs text-primary font-medium mb-1">SUBSIDIARY · INTERNATIONAL SALES</div>
+                        <div className="text-sm font-semibold leading-snug mb-1">Guangzhou Chanfer Intelligent Equipment Co., Ltd</div>
+                        <p className="text-xs text-muted-foreground leading-relaxed">Established 2025 · International sales and project integration</p>
+                      </div>
+                    </div>
+                    <p className="text-xs text-muted-foreground leading-relaxed mt-3">Both entities operate under one CHANFER brand — one contract, one accountable partner from design to commissioning.</p>
+                  </div>
                 </div>
 
                 {/* Two divisions */}

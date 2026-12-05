@@ -109,6 +109,10 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
   // Hero foreground content — default slide (shown on non-expo images)
   const defaultHeroContent = (
     <div className="max-w-2xl">
+      {/* Group claim */}
+      <div className="text-xs md:text-sm font-medium tracking-wide text-white/80 mb-3">
+        CHANFER Group — We don't just sell machines. We understand your industry.
+      </div>
       {/* Badge */}
       <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-semibold mb-6 border border-white/20 bg-white/10 backdrop-blur-sm text-white/90">
         <Zap size={13} className="text-accent" />
