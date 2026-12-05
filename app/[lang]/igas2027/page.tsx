@@ -65,6 +65,8 @@ export default async function IGAS2027Page({ params }: Props) {
     "@context": "https://schema.org",
     "@type": "Event",
     name: "IGAS 2027 - International Graphic Arts Show",
+    image: `${BASE_URL}/images/og/og-image-${locale}.jpg`,
+    description: "CHANFER will exhibit at IGAS 2027, the International Graphic Arts Show, at Tokyo Big Sight (East Exhibition Halls), Tokyo, from August 5 to 9, 2027. Discover card packaging machines and solutions at our booth.",
     startDate: "2027-08-05T11:00:00+09:00",
     endDate: "2027-08-09T17:00:00+09:00",
     eventStatus: "https://schema.org/EventScheduled",
@@ -83,6 +85,7 @@ export default async function IGAS2027Page({ params }: Props) {
     organizer: {
       "@type": "Organization",
       name: "Japan Printing Machinery Association / Prepress & Digital Printing Equipment Association",
+      url: "https://igas-tokyo.jp/en/",
     },
     performer: {
       "@type": "Organization",
@@ -95,7 +98,8 @@ export default async function IGAS2027Page({ params }: Props) {
       price: "0",
       priceCurrency: "JPY",
       availability: "https://schema.org/InStock",
-      url: `${BASE_URL}/${locale}/${PATH}`,
+      url: `${BASE_URL}/${locale}/${PATH}/`,
+      validFrom: "2026-01-01T00:00:00+09:00",
       description: "Free invitation pass via advance registration",
     },
   };
