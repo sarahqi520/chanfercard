@@ -66,7 +66,7 @@ export default async function IGAS2027Page({ params }: Props) {
     "@type": "Event",
     name: "IGAS 2027 - International Graphic Arts Show",
     image: `${BASE_URL}/images/og/og-image-${locale}.jpg`,
-    description: "CHANFER will exhibit at IGAS 2027, the International Graphic Arts Show, at Tokyo Big Sight (East Exhibition Halls), Tokyo, from August 5 to 9, 2027. Discover card packaging machines and solutions at our booth.",
+    description: "CHANFER will showcase its Card Candy Packaging solution at IGAS 2027 - high-speed pillow-style flow wrapping for trading card game (TCG) booster packs and collectible card sleeves. Visit us at Tokyo Big Sight, Tokyo, August 5 to 9, 2027.",
     startDate: "2027-08-05T11:00:00+09:00",
     endDate: "2027-08-09T17:00:00+09:00",
     eventStatus: "https://schema.org/EventScheduled",
