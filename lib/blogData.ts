@@ -5615,15 +5615,15 @@ export const blogPosts: BlogPost[] = [
     },
 
     title: {
-      zh: "开展第一天，客户问得最多的 5 个卡牌包装问题",
-      en: "Day One at PRINTING United: 5 Card-Packaging Questions We Hear Most",
-      ru: "Первый день на PRINTING United: 5 вопросов об упаковке для открыток, которые мы слышим чаще всего",
-      it: "Primo giorno a PRINTING United: 5 domande sul confezionamento carte che sentiamo più spesso",
-      de: "Tag eins auf der PRINTING United: 5 Fragen zur Kartenverpackung, die wir am häufigsten hören",
-      fr: "Premier jour à PRINTING United : 5 questions sur le conditionnement des cartes les plus entendues",
-      es: "Primer día en PRINTING United: las 5 preguntas sobre envasado de cartas que más oímos",
-      ko: "PRINTING United 첫날: 가장 많이 받은 카드 패키징 질문 5가지",
-      ja: "PRINTING United 初日：最も多く寄せられるカード包装の5つの質問",
+      zh: "2026 PRINTING United 展会回顾：客户问得最多的 5 个卡牌包装问题",
+      en: "PRINTING United 2026 Recap: 5 Card-Packaging Questions We Heard Most",
+      ru: "PRINTING United 2026: 5 вопросов об упаковке карт, которые мы слышали чаще всего",
+      it: "PRINTING United 2026: le 5 domande sul confezionamento carte più frequenti",
+      de: "PRINTING United 2026: die 5 häufigsten Fragen zur Kartenverpackung",
+      fr: "PRINTING United 2026 : les 5 questions les plus posées sur le conditionnement des cartes",
+      es: "PRINTING United 2026: las 5 preguntas más frecuentes sobre envasado de cartas",
+      ko: "PRINTING United 2026 회고: 가장 많이 받은 카드 패키징 질문 5가지",
+      ja: "PRINTING United 2026 回顧：最も多く寄せられたカード包装の5つの質問",
     },
 
     excerpt: {
@@ -5646,7 +5646,7 @@ export const blogPosts: BlogPost[] = [
 
         text: {
           zh: "今天 PRINTING United 开展第一天，N7411 展位前面从早站到晚。聊下来发现，不管是做 TCG、做 Pok mon 还是做闪卡礼盒的，问的卡牌包装问题居然高度重合。趁记忆还热，把这 5 个被问得最多的问题和工程师的回法记下来，没到现场的你也能照着自查。",
-          en: "PRINTING United opened today and Booth N7411 stayed busy from open to close. Talking with everyone — TCG, Pokémon, foil-collection boxes — the card-packaging questions overlapped almost perfectly. While it's fresh, here are the five asked most and how our engineers answer them. If you couldn't make it, use this as a self-check.",
+          en: "At PRINTING United 2026 (September 23-25, Las Vegas), Booth N7411 stayed busy from open to close. Talking with everyone — TCG, Pokémon, foil-collection boxes — the card-packaging questions overlapped almost perfectly. While it's fresh, here are the five asked most and how our engineers answer them. If you couldn't make it, use this as a self-check.",
           ru: "Сегодня открылась выставка PRINTING United, и стенд N7411 был занят с самого утра и до закрытия. Общаясь со всеми — TCG, Pokémon, коробки для коллекций фольгированных карт — мы заметили, что вопросы об упаковке карт почти полностью совпадали. Пока впечатления еще свежи, вот пять самых популярных вопросов и ответы на них от наших инженеров. Если вы не смогли прийти, воспользуйтесь этой информацией для самопроверки.",
           it: "PRINTING United ha aperto oggi e lo stand N7411 è rimasto affollato dall'apertura alla chiusura. Parlando con tutti — TCG, Pokémon, scatole per collezioni foil — le domande sul confezionamento carte si sovrapponevano quasi perfettamente. A caldo, ecco le cinque più frequenti e le risposte dei nostri tecnici. Se non hai potuto esserci, usale come autoverifica.",
           de: "Die PRINTING United hat heute geöffnet und an Stand N7411 war von Beginn bis Ende Betrieb. In Gesprächen mit TCG-, Pokémon- und Foliensammlungs-Herstellern überschnitten sich die Fragen zur Kartenverpackung fast vollständig. Solange es frisch ist, hier die fünf häufigsten und die Antworten unserer Ingenieure. Wenn Sie nicht dabei waren, nutzen Sie es als Selbstcheck.",
