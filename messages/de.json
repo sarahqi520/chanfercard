@@ -2,7 +2,15 @@
   "meta": {
     "title": "CHANFER | Automatisierte Verpackungslösungen für Spielkarten & Brettspiele",
     "description": "CHANFER (Guangzhou Chanfer Intelligent Equipment Co., Ltd.) — Komplettanbieter für automatisierte Verpackungslösungen für Spielkarten, Brettspiele und Sammelkarten. 6 Verpackungsmethoden, 15 Jahre am Markt, 25+ Jahre Teamerfahrung, mehr als 1.000 Kunden weltweit betreut.",
-    "keywords": "Kartenverpackungsmaschine, Spielkartenverpackung, Brettspielverpackung, Sammelkartenverpackung, automatischer Kartenzuführer, Kartenbeutelmaschine, Kartenbanderoliermaschine, Kartenschrumpffolienverpackung, Vierseiten-Siegelverpackung, Süßwarenverpackungsmaschine, Kartenverpackungslinie, CHANFER"
+    "keywords": "Kartenverpackungsmaschine, Spielkartenverpackung, Brettspielverpackung, Sammelkartenverpackung, automatischer Kartenzuführer, Kartenbeutelmaschine, Kartenbanderoliermaschine, Kartenschrumpffolienverpackung, Vierseiten-Siegelverpackung, Süßwarenverpackungsmaschine, Kartenverpackungslinie, CHANFER",
+    "aboutTitle": "Über CHANFER | Automatisierte Kartenverpackung",
+    "aboutDescription": "Erfahren Sie mehr über CHANFER — Komplettlösungen für die automatisierte Verpackung von Spielkarten, Sammelkarten und Brettspielen, von der Kartenzuführung und -zählung bis zum Kartonieren und Palettieren.",
+    "solutionsTitle": "Kartenverpackungslösungen | CHANFER",
+    "solutionsDescription": "6 bewährte Verfahren zur automatisierten Verpackung von Spielkarten, Sammelkarten und Brettspielen. Komplette Linien von der Kartenzuführung bis zur Palettierung.",
+    "machinesTitle": "Maschinenkatalog | CHANFER",
+    "machinesDescription": "Das komplette Sortiment an Verpackungsmaschinen für Karten: Zuführer, Verpackungsmaschinen, Kartoniersysteme, Palettierer und AI-Bildprüfsysteme.",
+    "contactTitle": "CHANFER kontaktieren | Kostenlose Beratung",
+    "contactDescription": "Sie möchten Ihre Kartenverpackung automatisieren? Kontaktieren Sie unser Team für eine maßgeschneiderte Lösung. WhatsApp: +86 187 1891 6678. E-Mail: sarah@gzchanfer.com"
   },
   "nav": {
     "home": "Startseite",
@@ -1011,7 +1019,7 @@
       "machineCatalog": "Maschinenkatalog",
       "aboutChanfer": "Über CHANFER",
       "contactUs": "Kontakt",
-      "downloadBrochure": "Broschüre herunterladen"
+      "downloadBrochure": "Broschüre anfordern"
     },
     "contactTitle": "Kontakt",
     "copyright": "© {year} {company}. Alle Rechte vorbehalten.",

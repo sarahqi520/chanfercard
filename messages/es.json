@@ -2,7 +2,15 @@
   "meta": {
     "title": "CHANFER | Soluciones Automatizadas de Envasado de Cartas de Juego y Juegos de Mesa",
     "description": "CHANFER (Guangzhou Chanfer Intelligent Equipment Co., Ltd.) — Soluciones de envasado automatizado integrales para cartas de juego, juegos de mesa y cartas coleccionables. 6 métodos de envasado, 15 años de operación, 25+ años de experiencia en equipo, más de 1000 clientes atendidos en todo el mundo.",
-    "keywords": "máquina de envasado de cartas, envasado de cartas de juego, envasado de juegos de mesa, envasado de cartas coleccionables, alimentador automático de cartas, máquina de embolsado de cartas, máquina de fajado de cartas, envasado termorretráctil de cartas, envasado de sellado cuatro lados, máquina de envasado tipo caramelo, línea de envasado de cartas, CHANFER"
+    "keywords": "máquina de envasado de cartas, envasado de cartas de juego, envasado de juegos de mesa, envasado de cartas coleccionables, alimentador automático de cartas, máquina de embolsado de cartas, máquina de fajado de cartas, envasado termorretráctil de cartas, envasado de sellado cuatro lados, máquina de envasado tipo caramelo, línea de envasado de cartas, CHANFER",
+    "aboutTitle": "Sobre CHANFER | Soluciones de envasado automático de cartas",
+    "aboutDescription": "Conozca CHANFER: soluciones integrales de envasado automático para cartas de juego, cartas coleccionables y juegos de mesa, desde la alimentación y el conteo hasta el encajonado y el paletizado.",
+    "solutionsTitle": "Soluciones de envasado de cartas | CHANFER",
+    "solutionsDescription": "6 métodos probados de envasado automático para cartas de juego, cartas coleccionables y juegos de mesa. Líneas completas desde la alimentación hasta el paletizado.",
+    "machinesTitle": "Catálogo de máquinas | CHANFER",
+    "machinesDescription": "Gama completa de máquinas de envasado de cartas: alimentadores, envasadoras, sistemas de encajonado, paletizadores y equipos de inspección visual con IA.",
+    "contactTitle": "Contactar con CHANFER | Consulta gratuita",
+    "contactDescription": "¿Quiere automatizar el envasado de sus cartas? Contacte con nuestro equipo para una solución a medida. WhatsApp: +86 187 1891 6678. Email: sarah@gzchanfer.com"
   },
   "nav": {
     "home": "Inicio",
@@ -1011,7 +1019,7 @@
       "machineCatalog": "Catálogo de Máquinas",
       "aboutChanfer": "Sobre CHANFER",
       "contactUs": "Contáctenos",
-      "downloadBrochure": "Descargar Folleto"
+      "downloadBrochure": "Solicitar el folleto"
     },
     "contactTitle": "Contacto",
     "copyright": "© {year} {company}. Todos los derechos reservados.",

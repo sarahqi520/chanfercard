@@ -2,7 +2,15 @@
   "meta": {
     "title": "CHANFER | 게임 카드 및 보드게임 자동 포장 솔루션",
     "description": "CHANFER (광저우 찬퍼 스마트 장비 유한회사) — 게임 카드, 보드게임, 트레이딩 카드를 위한 원스톱 자동 포장 솔루션. 6가지 포장 방식, 15년의 운영, 팀 경력 25년 이상, 전 세계 1,000곳 이상의 고객사 서비스 제공.",
-    "keywords": "카드 포장 기계, 게임 카드 포장, 보드게임 포장, 트레이딩 카드 포장, 자동 카드 공급기, 카드 포장기, 카드 밴딩기, 카드 수축 포장, 사면 실링 포장, 캔디 포장 기계, 카드 포장 라인, CHANFER"
+    "keywords": "카드 포장 기계, 게임 카드 포장, 보드게임 포장, 트레이딩 카드 포장, 자동 카드 공급기, 카드 포장기, 카드 밴딩기, 카드 수축 포장, 사면 실링 포장, 캔디 포장 기계, 카드 포장 라인, CHANFER",
+    "aboutTitle": "CHANFER 소개 | 카드 자동 포장 솔루션",
+    "aboutDescription": "게임 카드, 트레이딩 카드, 보드게임을 위한 원스톱 자동 포장 솔루션, CHANFER를 소개합니다. 카드 공급·계수부터 박스 포장·팔레타이징까지 전체 라인을 제공합니다.",
+    "solutionsTitle": "카드 포장 솔루션 | CHANFER",
+    "solutionsDescription": "게임 카드, 트레이딩 카드, 보드게임을 위한 6가지 검증된 자동 포장 방식. 카드 공급부터 팔레타이징까지 완전한 생산 라인.",
+    "machinesTitle": "장비 카탈로그 | CHANFER",
+    "machinesDescription": "카드 포장 자동화 장비 전 라인업: 카드 피더, 포장기, 카토닝 시스템, 팔레타이저, AI 비전 검사 장비.",
+    "contactTitle": "CHANFER 문의 | 무료 포장 상담",
+    "contactDescription": "카드 포장을 자동화하고 싶으신가요? 맞춤 솔루션을 위해 팀에 문의하세요. WhatsApp: +86 187 1891 6678. 이메일: sarah@gzchanfer.com"
   },
   "nav": {
     "home": "홈",
@@ -1011,7 +1019,7 @@
       "machineCatalog": "기계 카탈로그",
       "aboutChanfer": "CHANFER 소개",
       "contactUs": "문의하기",
-      "downloadBrochure": "브로슈어 다운로드"
+      "downloadBrochure": "브로셔 요청하기"
     },
     "contactTitle": "연락처",
     "copyright": "© {year} {company}. All rights reserved.",

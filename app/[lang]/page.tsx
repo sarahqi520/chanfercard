@@ -199,7 +199,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
               {localizedSolutions.map((sol, i) => (
                 <Link
                   key={sol.id}
-                  href={`/${locale}/solutions#${sol.id}`}
+                  href={`/${locale}/solutions/${sol.id}`}
                   className="group bg-card border border-border rounded-xl overflow-hidden card-hover hover:border-primary"
                 >
                   <div className="relative h-48 bg-muted overflow-hidden">

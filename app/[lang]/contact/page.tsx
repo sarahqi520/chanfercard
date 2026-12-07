@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getDictionary } from "@/lib/i18n/dictionaries";
-import { type Locale, localeOgLocale } from "@/lib/i18n/config";
+import { locales, type Locale, localeOgLocale } from "@/lib/i18n/config";
 import ContactContent from "./ContactContent";
 
 type Props = {
@@ -13,6 +13,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const dict = await getDictionary(locale);
   const meta = dict.meta as Record<string, string>;
   const baseUrl = "https://chanfercard.com";
+  const languages: Record<string, string> = {};
+  for (const l of locales) {
+    languages[l] = `${baseUrl}/${l}/contact`;
+  }
+  languages["x-default"] = `${baseUrl}/en/contact`;
   const title = meta.contactTitle ?? "Contact CHANFER | Get a Free Packaging Consultation";
   const description = meta.contactDescription ?? "";
 
@@ -42,6 +47,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     alternates: {
       canonical: `${baseUrl}/${locale}/contact`,
+      languages,
     },
   };
 }

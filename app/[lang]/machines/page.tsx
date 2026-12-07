@@ -4,7 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { getDictionary, type Dictionary } from "@/lib/i18n/dictionaries";
 import { machineProducts } from "@/lib/data";
-import { type Locale } from "@/lib/i18n/config";
+import { locales, type Locale } from "@/lib/i18n/config";
 
 interface Props {
   params: Promise<{ lang: string }>;
@@ -16,6 +16,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const dict = await getDictionary(locale);
   const meta = dict.meta as Record<string, string>;
   const baseUrl = "https://chanfercard.com";
+  const languages: Record<string, string> = {};
+  for (const l of locales) {
+    languages[l] = `${baseUrl}/${l}/machines`;
+  }
+  languages["x-default"] = `${baseUrl}/en/machines`;
   const title = meta.machinesTitle ?? "Machine Catalog | CHANFER";
   const description = meta.machinesDescription ?? "";
 
@@ -44,6 +49,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     alternates: {
       canonical: `${baseUrl}/${locale}/machines`,
+      languages,
     },
   };
 }

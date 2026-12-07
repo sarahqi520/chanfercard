@@ -2,7 +2,15 @@
   "meta": {
     "title": "CHANFER | Solutions d'emballage automatisé pour cartes de jeu et jeux de société",
     "description": "CHANFER (Guangzhou Chanfer Intelligent Equipment Co., Ltd.) — Solutions d'emballage automatisé clés en main pour cartes de jeu, jeux de société et cartes à collectionner. 6 méthodes d'emballage, 15 ans d'activité, 25+ ans d'expérience d'équipe, plus de 1 000 clients servis dans le monde entier.",
-    "keywords": "machine d'emballage de cartes, emballage de cartes de jeu, emballage de jeux de société, emballage de cartes à collectionner, distributeur automatique de cartes, machine de mise en sachet de cartes, machine de cerclage de cartes, rétractation de cartes, scellage quatre côtés, machine d'emballage de bonbons, ligne d'emballage de cartes, CHANFER"
+    "keywords": "machine d'emballage de cartes, emballage de cartes de jeu, emballage de jeux de société, emballage de cartes à collectionner, distributeur automatique de cartes, machine de mise en sachet de cartes, machine de cerclage de cartes, rétractation de cartes, scellage quatre côtés, machine d'emballage de bonbons, ligne d'emballage de cartes, CHANFER",
+    "aboutTitle": "À propos de CHANFER | Solutions d'emballage automatisé de cartes",
+    "aboutDescription": "Découvrez CHANFER — solutions complètes d'emballage automatisé pour cartes à jouer, cartes à collectionner et jeux de société, de l'alimentation et du comptage à l'encartonnage et à la palettisation.",
+    "solutionsTitle": "Solutions d'emballage de cartes | CHANFER",
+    "solutionsDescription": "6 méthodes éprouvées d'emballage automatisé pour cartes à jouer, cartes à collectionner et jeux de société. Lignes complètes de l'alimentation à la palettisation.",
+    "machinesTitle": "Catalogue machines | CHANFER",
+    "machinesDescription": "Gamme complète de machines d'emballage de cartes : distributeurs, emballeuses, systèmes d'encartonnage, palettiseurs et systèmes de contrôle visuel IA.",
+    "contactTitle": "Contacter CHANFER | Consultation gratuite",
+    "contactDescription": "Vous souhaitez automatiser l'emballage de vos cartes ? Contactez notre équipe pour une solution sur mesure. WhatsApp : +86 187 1891 6678. E-mail : sarah@gzchanfer.com"
   },
   "nav": {
     "home": "Accueil",
@@ -1011,7 +1019,7 @@
       "machineCatalog": "Catalogue des machines",
       "aboutChanfer": "À propos de CHANFER",
       "contactUs": "Nous contacter",
-      "downloadBrochure": "Télécharger la brochure"
+      "downloadBrochure": "Demander la brochure"
     },
     "contactTitle": "Contact",
     "copyright": "© {year} {company}. Tous droits réservés.",

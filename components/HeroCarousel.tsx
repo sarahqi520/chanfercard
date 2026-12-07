@@ -34,10 +34,11 @@ export default function HeroCarousel({
             <div key={src} className="relative h-full w-full shrink-0">
               <Image
                 src={src}
-                alt=""
+                alt="CHANFER automated card packaging line for trading cards, game cards and board games"
                 fill
                 className="object-cover object-center"
                 priority={i === 0}
+                sizes="100vw"
                 unoptimized
               />
             </div>

@@ -2,7 +2,15 @@
   "meta": {
     "title": "CHANFER | ゲームカード・ボードゲーム自動包装ソリューション",
     "description": "CHANFER（Guangzhou Chanfer Intelligent Equipment Co., Ltd.）— ゲームカード、ボードゲーム、トレーディングカード向けのワンストップ自動包装ソリューション。6種類の包装方法、15年の運営、25年以上のチーム経験、世界中で1,000社以上のお客様にご利用いただいています。",
-    "keywords": "カード包装機, ゲームカード包装, ボードゲーム包装, トレーディングカード包装, 自動カードフィーダー, カード袋詰め機, カード結束機, カードシュリンク包装, 四方シール包装, キャンディ包装機, カード包装ライン, CHANFER"
+    "keywords": "カード包装機, ゲームカード包装, ボードゲーム包装, トレーディングカード包装, 自動カードフィーダー, カード袋詰め機, カード結束機, カードシュリンク包装, 四方シール包装, キャンディ包装機, カード包装ライン, CHANFER",
+    "aboutTitle": "CHANFERについて | カード自動包装ソリューション",
+    "aboutDescription": "ゲームカード、トレーディングカード、ボードゲーム向けのワンストップ自動包装ソリューション、CHANFERをご紹介します。カード供給・計数から箱詰め・パレタイズまで全ラインを提供します。",
+    "solutionsTitle": "カード包装ソリューション | CHANFER",
+    "solutionsDescription": "ゲームカード、トレーディングカード、ボードゲーム向けの実証済み6種類の自動包装方式。カード供給からパレタイズまでの完全ライン。",
+    "machinesTitle": "設備カタログ | CHANFER",
+    "machinesDescription": "カード包装自動化設備の全ラインナップ：カードフィーダー、包装機、カートニングシステム、パレタイザー、AI画像検査装置。",
+    "contactTitle": "CHANFERお問い合わせ | 無料包装相談",
+    "contactDescription": "カード包装を自動化しませんか？最適なソリューションについてチームにご相談ください。WhatsApp: +86 187 1891 6678。メール: sarah@gzchanfer.com"
   },
   "nav": {
     "home": "ホーム",
@@ -1011,7 +1019,7 @@
       "machineCatalog": "機械カタログ",
       "aboutChanfer": "CHANFERについて",
       "contactUs": "お問い合わせ",
-      "downloadBrochure": "パンフレットをダウンロード"
+      "downloadBrochure": "資料を請求する"
     },
     "contactTitle": "お問い合わせ",
     "copyright": "© {year} {company}. All rights reserved.",

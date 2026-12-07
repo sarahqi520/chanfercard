@@ -21,6 +21,18 @@ import { teamPhotos, clientPhotos, mediaReady } from "@/lib/media";
 import fs from "fs";
 import path from "path";
 
+function certAlt(fileName: string): string {
+  const n = fileName.toLowerCase();
+  if (n.includes("高新") || n.includes("high-tech")) return "National High-Tech Enterprise certificate, 2025";
+  if (n.includes("2 ce") || n.includes("ce.jpg")) return "CE conformity certificate";
+  if (n.includes("iso")) return "ISO 9001 quality management system certificate";
+  if (n.includes("质量")) return "Quality management certificate";
+  if (n.includes("发明专利")) return "Invention patent certificate for automated card packaging machinery";
+  if (n.includes("外观设计")) return "Design patent certificate for card packaging equipment";
+  if (n.includes("实用新型") || n.includes("实新")) return "Utility model patent certificate for card packaging machinery";
+  return "Patent certificate for automated card packaging equipment";
+}
+
 interface Props {
   params: Promise<{ lang: string }>;
 }
@@ -145,7 +157,7 @@ export default async function AboutPage({ params }: Props) {
       .sort()
       .map((f) => ({
         src: `/images/company/certs/${f}`,
-        alt: f.replace(/\.[^.]+$/, "").replace(/[-_]/g, " "),
+        alt: certAlt(f),
       }));
   } catch {
     // directory empty or not found — fall back to single overview image

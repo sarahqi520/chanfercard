@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { getDictionary } from "@/lib/i18n/dictionaries";
-import { type Locale } from "@/lib/i18n/config";
+import { locales, type Locale } from "@/lib/i18n/config";
 import SolutionsContent from "./SolutionsContent";
 
 interface Props {
@@ -15,6 +15,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const dict = await getDictionary(locale);
   const meta = dict.meta as Record<string, string>;
   const baseUrl = "https://chanfercard.com";
+  const languages: Record<string, string> = {};
+  for (const l of locales) {
+    languages[l] = `${baseUrl}/${l}/solutions`;
+  }
+  languages["x-default"] = `${baseUrl}/en/solutions`;
   const title = meta.solutionsTitle ?? "Card Packaging Solutions | CHANFER";
   const description = meta.solutionsDescription ?? "";
 
@@ -43,6 +48,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     alternates: {
       canonical: `${baseUrl}/${locale}/solutions`,
+      languages,
     },
   };
 }
