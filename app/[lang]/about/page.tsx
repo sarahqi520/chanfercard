@@ -15,7 +15,7 @@ import {
 import Image from "next/image";
 import Link from "next/link";
 import { getDictionary } from "@/lib/i18n/dictionaries";
-import { type Locale } from "@/lib/i18n/config";
+import { locales, type Locale } from "@/lib/i18n/config";
 import PhotoGallery from "@/components/PhotoGallery";
 import { teamPhotos, clientPhotos, mediaReady } from "@/lib/media";
 import fs from "fs";
@@ -43,6 +43,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const dict = await getDictionary(locale);
   const meta = dict.meta as Record<string, string>;
   const baseUrl = "https://chanfercard.com";
+  const languages: Record<string, string> = {};
+  for (const l of locales) {
+    languages[l] = `${baseUrl}/${l}/about`;
+  }
+  languages["x-default"] = `${baseUrl}/en/about`;
   const title = meta.aboutTitle ?? "About CHANFER | 15 Years in Operation, 25+ Years of Team Experience";
   const description = meta.aboutDescription ?? "";
 
@@ -71,6 +76,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     alternates: {
       canonical: `${baseUrl}/${locale}/about`,
+      languages,
     },
   };
 }
