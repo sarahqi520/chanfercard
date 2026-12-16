@@ -280,7 +280,7 @@ export const packagingSolutions: PackagingSolution[] = [
       "High-end product presentation",
       "Limited edition card bundles",
     ],
-    videoId: "6cp1MhRoKbo",
+    videoId: "OgNH0LVb020",
   },
 ];
 
